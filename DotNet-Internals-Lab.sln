@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week01-Memory", "Week01-Memory\Lab\Week01-Memory.csproj", "{6AE0D80E-2D53-45DF-B3C9-C9888CC224D7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Dot-Internals-Lab", "Dot-Internals-Lab", "{B9C9354E-4915-452B-99CD-BC9E835C1702}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week02-Async", "Week01-Memory\Week02-Async\Week02-Async.csproj", "{ABA41FE6-F394-4FD5-A704-5C84B775595C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AE0D80E-2D53-45DF-B3C9-C9888CC224D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AE0D80E-2D53-45DF-B3C9-C9888CC224D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AE0D80E-2D53-45DF-B3C9-C9888CC224D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AE0D80E-2D53-45DF-B3C9-C9888CC224D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABA41FE6-F394-4FD5-A704-5C84B775595C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABA41FE6-F394-4FD5-A704-5C84B775595C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABA41FE6-F394-4FD5-A704-5C84B775595C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABA41FE6-F394-4FD5-A704-5C84B775595C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6AE0D80E-2D53-45DF-B3C9-C9888CC224D7} = {B9C9354E-4915-452B-99CD-BC9E835C1702}
+		{ABA41FE6-F394-4FD5-A704-5C84B775595C} = {B9C9354E-4915-452B-99CD-BC9E835C1702}
+	EndGlobalSection
+EndGlobal
